@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For My Mayy 💚 | Happy Girlfriend's Day</title>
+  
+  <!-- Canvas Confetti CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Floating Background Particles -->
+  <div id="particle-container"></div>
+
+  <!-- Audio Player Widget -->
+  <div class="audio-control" id="audioToggle">
+    <span class="music-icon">🎵</span>
+    <span class="music-text">Play Our Song</span>
+    <audio id="bgMusic" loop src="assets/music/song.mp3"></audio>
+  </div>
+
+  <!-- Main Digital Book Container -->
+  <main class="book-viewport">
+    <div class="book-frame">
+      
+      <!-- CHAPTER 0: COVER / OPENING -->
+      <section class="chapter-page active" id="page-0">
+        <div class="chapter-content cover-layout">
+          <div class="hero-card">
+            <div class="badge-pill">
+              <span class="heart-pulse">💚</span> FOR MY MAYY
+            </div>
+            
+            <h1 class="romantic-title">Our Story</h1>
+            <p class="hero-subtitle">A collection of our quietest moments, sweetest laughs, and endless memories.</p>
+
+            <div class="divider-glow"></div>
+
+            <p class="quote-hero">
+              "Every little moment became a memory.<br>
+              Every memory became a part of us.<br>
+              And somehow, every part of us became my favorite story."
+            </p>
+
+            <div class="cover-cta">
+              <button class="nav-btn primary-btn pulse-glow" onclick="nextPage()">OPEN OUR STORY →</button>
+            </div>
+            <p class="subtle-note">Made with love, for the girl who became my favorite person.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 1: THE BEGINNING -->
+      <section class="chapter-page" id="page-1">
+        <div class="chapter-content">
+          <span class="chapter-num">CHAPTER 01</span>
+          <h2>The Beginning & Early Days</h2>
+          <p class="chapter-desc">How a normal meeting slowly turned into a story filled with calls, rain, and unforgettable care.</p>
+          
+          <div class="timeline-container">
+            <div class="timeline-card">
+              <span class="date-tag">May 03 / 04, 2026</span>
+              <h3>The Day It All Started</h3>
+              <p>Maybe May 3rd was the beginning in my heart, or May 4th was the day we actually met. Either way, this was the moment our paths crossed.</p>
+            </div>
+
+            <div class="timeline-card">
+              <span class="date-tag">May 14 & 16, 2026</span>
+              <h3>First Call & First Snap</h3>
+              <p>One voice, one conversation, and a small Snapchat text. The little doors that quietly opened into our entire world.</p>
+            </div>
+
+            <div class="timeline-card highlight-card">
+              <span class="date-tag">May 19, 2026</span>
+              <h3>First Outing — Buying Tablet</h3>
+              <p>A simple walk to the pharmacy. Not a grand date, but it was the very first time I truly felt your care for me.</p>
+            </div>
+
+            <div class="timeline-card">
+              <span class="date-tag">May 21, 2026</span>
+              <h3>Rain, Moong Dal, Lays & You</h3>
+              <p>The first time I walked with you from the company to the PG after a small rain. Walking together, eating Moong Dal + Lays, and spending time with you.</p>
+              <p class="memory-quote">
+                "Sometimes the simplest moments become the memories we never want to lose."
+              </p>
+            </div>
+
+            <div class="timeline-card">
+              <span class="date-tag">May 26, 2026</span>
+              <h3>The Day You Changed Something In Me</h3>
+              <p>Our mirror photo, our first chocolate ice cream 🍫🍦, and the day you helped me break through my inferiority complex.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 2: THE BEGINNING OF US -->
+      <section class="chapter-page" id="page-2">
+        <div class="chapter-content">
+          <span class="chapter-num">CHAPTER 02</span>
+          <h2>When We Chose Each Other</h2>
+          
+          <div class="proposal-box">
+            <div class="moon-icon">🌙</div>
+            <span class="date-tag">June 1st, 2026</span>
+            <h3 class="moon-quote">"Isn't the moon beautiful?"</h3>
+            <p>My quiet way of asking you to become mine forever.</p>
+          </div>
+
+          <div class="feature-memory">
+            <span class="date-tag">June 6th, 2026</span>
+            <h3>Our First Big Day Together</h3>
+            <p>Our very first original, proper outing together—a day packed with so many beautiful firsts.</p>
+
+            <div class="mini-memory-list">
+              <p>🚆 <strong>Train Travel:</strong> Our first train journey together, sharing laughs all along the way.</p>
+              <p>🎬 <strong>First Movie:</strong> Heading to AeroHub to watch <i>Parimala and Co</i> together.</p>
+              <p>🛍️ <strong>Express Avenue Mall:</strong> Exploring the mall, shopping, and taking in every moment.</p>
+              <p>💚 <strong>The Green Dress:</strong> Buying that gorgeous green dress for you—a color that slowly became our favorite.</p>
+              <p>💎 <strong>The Bracelet:</strong> Finding that special bracelet we both liked so much and buying it for you.</p>
+            </div>
+
+            <p class="memory-quote">
+              "I spent the entire day just admiring and sighting you. Whether we were travelling, shopping, or watching the movie, I couldn't stop looking at you."
+            </p>
+          </div>
+
+          <div class="proposal-box alt-glow">
+            <span class="date-tag">June 22nd, 2026 — Her Proposal</span>
+            <h3 class="handwritten-quote">"I'll be there whatever happens."</h3>
+            <p>You held my hand and chose me too. A promise I will hold onto forever.</p>
+          </div>
+
+          <div class="feature-memory">
+            <span class="date-tag">June 23rd, 2026</span>
+            <h3>The Kathipara Night</h3>
+            <p>An unforgettable night filled with warmth, quiet conversations, and sweet moments.</p>
+
+            <div class="mini-memory-list">
+              <p>🚆 <strong>Late-Night Journey:</strong> Traveling together late at night, enjoying the calm and quiet roads.</p>
+              <p>🎧 <strong>Listening to Songs:</strong> Sharing earphones and listening to our favorite tracks together.</p>
+              <p>😴 <strong>Sleeping on Your Lap:</strong> Feeling completely safe and peaceful sleeping on your lap.</p>
+              <p>💋 <strong>Sweet Kisses:</strong> 11 precious kisses from you, and 5 from me.</p>
+            </div>
+
+            <p class="memory-quote">
+              "The night I truly realized how blessed I am to have you by my side."
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 3: INSIDE JOKES & MINI QUIZ -->
+      <section class="chapter-page" id="page-3">
+        <div class="chapter-content">
+          <span class="chapter-num">CHAPTER 03</span>
+          <h2>The Little Things & Secret Jokes</h2>
+          <p class="chapter-desc">Click each secret card below to unlock a memory!</p>
+
+          <div class="interactive-grid">
+            <div class="secret-card" onclick="toggleCard(this)">
+              <div class="card-front">PAPER 📄</div>
+              <div class="card-back">I call you Paper because you're so light you could almost fly away! 💨❤️</div>
+            </div>
+
+            <div class="secret-card" onclick="toggleCard(this)">
+              <div class="card-front">NIGHT SERVICE 🌙</div>
+              <div class="card-back">we only know that</div>
+            </div>
+
+            <div class="secret-card" onclick="toggleCard(this)">
+              <div class="card-front">"PAITHYAM" 😜</div>
+              <div class="card-back">"Un mela dhan." ❤️</div>
+            </div>
+
+            <div class="secret-card" onclick="toggleCard(this)">
+              <div class="card-front">YOUR SILENT SCOLDING 😤</div>
+              <div class="card-back">When you get angry, but the words stay inside your mouth and nothing comes out!</div>
+            </div>
+
+            <div class="secret-card" onclick="toggleCard(this)">
+              <div class="card-front">YOUR CUTE SMILE 😊</div>
+              <div class="card-back">The prettiest sight in the entire world that instantly makes my day better.</div>
+            </div>
+
+            <div class="secret-card" onclick="toggleCard(this)">
+              <div class="card-front">HOLDING HANDS 🤝</div>
+              <div class="card-back">Interlocking fingers and feeling complete every time I hold your hand.</div>
+            </div>
+
+            <div class="secret-card" onclick="toggleCard(this)">
+              <div class="card-front">DRINKING HORLICKS ☕</div>
+              <div class="card-back">Watching you drink Horlicks with so much joy and genuine happiness!</div>
+            </div>
+
+            <div class="secret-card" onclick="toggleCard(this)">
+              <div class="card-front">LOTTE CHOCO PIE 🥧</div>
+              <div class="card-back">Watching you happily eat Lotte Choco Pie—one of my absolute favorite little views of you!</div>
+            </div>
+
+            <div class="secret-card" onclick="toggleCard(this)">
+              <div class="card-front">YOUR DAILY ATTACKS 🥊</div>
+              <div class="card-back">You constantly attacking, pinching, and picking fights with me every single chance you get!</div>
+            </div>
+          </div>
+
+          <!-- MINI QUIZ SECTION -->
+          <div class="quiz-box">
+            <h3>💚 How Well Do You Know Us?</h3>
+            <p id="quiz-question">What was our very first ice cream flavor together?</p>
+            <div class="quiz-options" id="quiz-options">
+              <button onclick="checkAnswer(false, this)">Vanilla</button>
+              <button onclick="checkAnswer(true, this)">Chocolate 🍫</button>
+              <button onclick="checkAnswer(false, this)">Strawberry</button>
+            </div>
+            <p id="quiz-feedback" class="quiz-feedback"></p>
+          </div>
+        </div>
+      </section>
+      <!-- CHAPTER 4: PHOTO GALLERY & FAVORITES -->
+      <section class="chapter-page" id="page-4">
+        <div class="chapter-content">
+          <span class="chapter-num">CHAPTER 04</span>
+          <h2>Our Photo Gallery 📷</h2>
+          <p class="chapter-desc">A collection of your favorite captured moments.</p>
+
+          <div class="gallery-grid">
+            <div class="gallery-item">
+              <img src="assets/photos/first_photo.jpeg" alt="First Photo Together">
+              <span class="gallery-caption">First Photo Together 📸</span>
+            </div>
+
+            <div class="gallery-item">
+              <img src="assets/photos/first_icecream.jpeg" alt="First Ice Cream">
+              <span class="gallery-caption">First Ice Cream 🍦</span>
+            </div>
+
+            <div class="gallery-item">
+              <img src="assets/photos/first_movie.jpeg" alt="First Movie">
+              <span class="gallery-caption">AeroHub & Movie Day 🎬</span>
+            </div>
+
+            <div class="gallery-item">
+              <img src="assets/photos/proposal.jpeg" alt="Proposal Day">
+              <span class="gallery-caption">My Proposal 🌙</span>
+            </div>
+
+            <div class="gallery-item">
+              <img src="assets/photos/photoshoot.jpeg" alt="Photoshoot">
+              <span class="gallery-caption">My Miss World ✨</span>
+            </div>
+
+            <div class="gallery-item">
+              <img src="assets/photos/kathipara.jpeg" alt="Kathipara Night">
+              <span class="gallery-caption">Kathipara Night 🌙</span>
+            </div>
+
+            <div class="gallery-item">
+              <img src="assets/photos/marinamall.jpeg" alt="Marina Mall">
+              <span class="gallery-caption">Marina Mall Outing 🛍️</span>
+            </div>
+
+            <div class="gallery-item">
+              <img src="assets/photos/hometown.jpeg" alt="Hometown Journey">
+              <span class="gallery-caption">Hometown Journey 🚆</span>
+            </div>
+          </div>
+
+          <!-- REDESIGNED STUNNING FAVORITES & NICKNAMES SHOWCASE -->
+          <div class="favorites-showcase">
+            <div class="showcase-header">
+              <div class="sparkle-icon">✨</div>
+              <h3>The Little Things We Love Most</h3>
+              <p>The colors, melodies, and names that belong only to us.</p>
+            </div>
+
+            <div class="showcase-grid">
+              
+              <!-- Favorite Color Card -->
+              <div class="showcase-card color-card">
+                <div class="card-icon-wrapper">💚</div>
+                <div class="card-info">
+                  <span class="card-label">Favorite Color</span>
+                  <h4>Green</h4>
+                  <p>The color of our world, your green dress, and our favorite memories together.</p>
+                </div>
+              </div>
+
+              <!-- Nicknames Card -->
+              <div class="showcase-card nickname-card">
+                <div class="card-icon-wrapper">🥰</div>
+                <div class="card-info">
+                  <span class="card-label">our Special Names</span>
+                  <div class="name-pill-container">
+                    <span class="name-pill">Daddy</span>
+                    <span class="name-separator">&</span>
+                    <span class="name-pill">Mayy</span>
+                  </div>
+                  <p>Two simple words that mean everything when we say them.</p>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Our Songs Full-Width Showcase -->
+            <div class="showcase-banner-card">
+              <div class="banner-icon">🎵</div>
+              <div class="banner-content">
+                <span class="card-label">The Soundtrack of Us</span>
+                <div class="song-tags">
+                  <span class="song-tag">I Found Her</span>
+                  <span class="song-tag">Mudhal Nee Mudivum Nee</span>
+                  <span class="song-tag">Konjam Konjam</span>
+                </div>
+                <p>Songs that carry the echo of our laughter and the warmth of our late-night talks.</p>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+      </section>
+
+      <!-- CHAPTER 5: PROMISES & LETTER -->
+      <section class="chapter-page" id="page-5">
+        <div class="chapter-content">
+          <span class="chapter-num">CHAPTER 05</span>
+          <h2>From Me To You</h2>
+
+          <div class="letter-paper">
+            <h3 class="letter-salutation">Dearest Mayy,</h3>
+            <p>I am truly grateful to have you in my life. I honestly feel lucky every single day. I promise to always respect your feelings, your thoughts, your decisions, and your dreams.</p>
+            <p>I don't mean only the things that happen between us—share everything with me. Your happiness, your sadness, and whatever bothers you. I will always be there for all parts of your life.</p>
+            <p class="tamil-promise">"Nan irukenn and irupenn namakaga."</p>
+            <p class="letter-closing">Forever Yours,<br><strong>Mothishwaran</strong></p>
+          </div>
+
+          <div class="statement-card">
+            <h2>YOU AND I ARE GOING TO MAKE IT.</h2>
+            <p>No matter if it takes 6 months or 2 years. No matter how long it takes, I'll keep choosing you every single day.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CHAPTER 6: FINAL SURPRISE -->
+      <section class="chapter-page" id="page-6">
+        <div class="chapter-content final-layout">
+          <span class="chapter-num">THE FINAL CHAPTER</span>
+          <h1 class="gorgeous-heading">Hey Gorgeous ❤️</h1>
+          <p class="final-text">
+            Every single time I see you, you somehow become even more beautiful than the last time. You are my Miss World, today and always.
+          </p>
+
+          <div class="big-declaration">
+            <h2>I Loveee Youuu ❤️❤️</h2>
+            <p>I'll love you with all my heart until my very last breath.</p>
+          </div>
+
+          <div class="surprise-box" id="surprise-container">
+            <button class="nav-btn primary-btn pulse" onclick="revealSurprise()">OPEN YOUR LAST SURPRISE →</button>
+            <div id="final-revelation" class="hidden-surprise">
+              <p class="quote-hero">
+                "If I could choose one thing again and again, in every version of my life, I think I'd still choose you."
+              </p>
+              <h1 class="grand-wish">Happy Girlfriend's Day, Mayy. 💚</h1>
+              <p class="subtle-note">Thank you for becoming my favorite part of my life.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PERSISTENT CHAPTER NAVIGATION CONTROLS -->
+      <footer class="book-controls" id="bookControls">
+        <button id="prevBtn" class="nav-btn secondary-btn" onclick="prevPage()">← Back</button>
+        <span id="pageIndicator" class="page-indicator">Chapter 0 / 6</span>
+        <button id="nextBtn" class="nav-btn primary-btn" onclick="nextPage()">Next →</button>
+      </footer>
+
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
